@@ -320,6 +320,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [KLING AI](https://klingai.com/) - Tools for creating imaginative images and videos.
 - [Hailuo AI](https://hailuoai.video/) - AI-powered text-to-video generator.
 
+- [videos.social](https://videos.social/?utm_source=VHMDigital-awesome-generative-ai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blog posts, PDFs, and prompts into editable faceless videos.
 ### Avatars
 
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
